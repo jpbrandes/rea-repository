@@ -1,10 +1,10 @@
 # REARepository
 Um repositório contendo um material educativo envolvendo frameworks de programação.
 
-## REA-Frameworks
+## src
 Pasta com todos os arquivos principais do REA.
 
-## ToDoList
+## demo
 Uma aplicação prática de lista de tarefas desenvolvida em Python utilizando o framework FastAPI e banco de dados SQLite para demonstrar os conceitos de CRUD.
 
 ## Como executar o projeto
