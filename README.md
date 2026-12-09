@@ -1,4 +1,4 @@
-# REARepository
+# Rea-repository
 Um repositório contendo um material educativo envolvendo frameworks de programação.
 
 ## src
